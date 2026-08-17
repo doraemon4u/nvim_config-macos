@@ -7,5 +7,8 @@ foo.*
 *.log
 data
 
-# 本地代码图谱索引（可重建，不入库）
-.codegraph/
+# 本地代码图谱索引（符号链接，可重建，不入库）
+.codegraph
+
+# opencode 工具目录（计划/状态，不入库）
+.omo/
