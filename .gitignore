@@ -1,0 +1,11 @@
+tt.*
+.tests
+doc/tags
+debug
+.repro
+foo.*
+*.log
+data
+
+# 本地代码图谱索引（可重建，不入库）
+.codegraph/
